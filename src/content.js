@@ -26,7 +26,7 @@ export const person = {
 
 export const contact = {
   email: "abdul.kader.anik.cse.071@gmail.com",
-  whatsapp: "https://wa.me/8801560062878",
+  whatsapp: "https://wa.me/8801880807633",
   github: "https://github.com/anik071",
   facebook: "https://www.facebook.com/AKanik1013",
   codeforces: "https://codeforces.com/profile/Anik_071",
